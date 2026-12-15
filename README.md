@@ -1,20 +1,29 @@
 # Harish Pagunta
 
-Senior Product Manager working on enterprise AI products. 8+ years building enterprise SaaS, analytics and AI products. Based in Hyderabad, India.
-
-I learn in public: where AI belongs in a product, how to test it, and how to ship it responsibly.
+Senior Product Manager across enterprise SaaS, data platforms, insurtech, mobile and AI products. I build in public: how I make core product decisions, and how I bring AI into products responsibly. Based in Hyderabad, India.
 
 ## Building in public
 
 - **[AI Product Management Lab](https://github.com/harishpagunta/ai-product-management-lab)**: a 30-day plan of AI PM artifacts on RAG, agents, evaluation and guardrails, all built around one fictional travel stays marketplace, Staylane.
-- **[ai-minutes](https://github.com/harishpagunta/ai-minutes)**: learn AI a few minutes a day, with short lessons and a quick check for busy professionals. Coming soon.
+- **[ai-minutes](https://github.com/harishpagunta/ai-minutes)**: learn AI a few minutes a day, with short lessons and a quick check. Coming soon.
+
+## How I've grown as a PM over 8+ years
+
+- **Mobile products (2016 to 2021):** growth for 10+ games, then a security and safety app portfolio that reached 100K+ users
+- **Conversational self-service (2021):** insurance journeys with WhatsApp automation and a path to a human agent
+- **Data platforms (2022):** consolidated two acquired analytics products and moved 40% of customers onto one platform
+- **Enterprise workflows and AI (2023 to now):** sales enablement tools for 500+ field users, and AI-assisted seller journeys
 
 ## What I work on
 
-- AI product strategy: when to use GenAI, and when not to
-- RAG and agent workflows, with human approval where it matters
-- Evaluation: turning real failures into checks that gate releases
-- Responsible AI and guardrails
+- Product strategy and roadmaps built on usage data and customer problems
+- Platform consolidation and customer migration
+- Adoption, not just shipping
+- Applied AI: RAG, agent workflows with human approval, evaluation and guardrails
+
+## Writing
+
+Essays on product decisions, platform consolidation, adoption and AI at [harishpagunta.com/in-my-words](https://harishpagunta.com/in-my-words).
 
 ## Find me
 
