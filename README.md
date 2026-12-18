@@ -4,8 +4,12 @@ Senior Product Manager across enterprise SaaS, data platforms, insurtech, mobile
 
 ## Building in public
 
-- **[AI Product Management Lab](https://github.com/harishpagunta/ai-product-management-lab)**: a 30-day plan of AI PM artifacts on RAG, agents, evaluation and guardrails, all built around one fictional travel stays marketplace, Staylane.
+- **[AI Product Management Lab](https://github.com/harishpagunta/ai-product-management-lab)**: a 30-day plan of AI PM artifacts on RAG, agents, evaluation and guardrails, all built around one fictional travel stays marketplace, Staylane. All 30 days are published, and I'm now reworking each day with real public data and sources.
 - **[ai-minutes](https://github.com/harishpagunta/ai-minutes)**: learn AI a few minutes a day, with short lessons and a quick check. Coming soon.
+
+## Open source
+
+- **[ai-evaluation-plan skill](https://github.com/deanpeters/Product-Manager-Skills/pull/33)**: a skill I proposed to the Product Manager Skills library, for planning how to evaluate an AI feature before it ships.
 
 ## How I've grown as a PM over 8+ years
 
